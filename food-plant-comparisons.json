@@ -1,0 +1,1454 @@
+{
+  "_comment": "Preparation/form risk comparison tables (foods), lookalike/part disambiguation tables (plants), and source-reconciliation evidence notes compiled by Meowledge. Every figure traces to the verbatim source quotes in can-cats-eat.json and plants.json. CC BY 4.0.",
+  "version": "1.1",
+  "updated": "2026-12-28",
+  "entries": [
+    {
+      "family": "food",
+      "slug": "chicken",
+      "name": "Chicken",
+      "verdict": "safe",
+      "url": "https://meowledge.app/can-cats-eat/chicken",
+      "datePublished": "2026-09-15",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "Treat caps differ by source: AAHA says no more than 10% of total intake, Cornell Feline Health Center says 10 to 15% of daily calories, and the ASPCA says 5% or less of daily food intake; the page prints each limit rather than averaging them.",
+      "comparison": {
+        "heading": "Chicken forms and preparation",
+        "intro": "Plain, cooked, lean, boneless chicken is the treat; bones, seasoning, raw meat and fatty pieces are the hazards.",
+        "columns": [
+          "Form / part",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Small amounts of lean, cooked chicken, free of bones and seasoning",
+              "Occasional treat",
+              "ASPCA lists small amounts of lean cooked chicken free of bones and seasoning as okay; treat limits differ by source."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Bones",
+              "Avoid",
+              "ASPCA: dogs and cats might sustain injury or obstruction to the gastrointestinal tract when ingesting bones, which could require surgery."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Seasoning, including onion and garlic",
+              "Avoid",
+              "ASPCA says keep it free of seasoning; Merck warns raw, cooked, dehydrated or granulated onions and garlic can result in Heinz body hemolytic anemia in cats."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Raw or undercooked chicken",
+              "Avoid",
+              "Merck says raw or undercooked poultry can carry Campylobacter; ASPCA warns raw meat can contain Salmonella and E. coli."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Fatty pieces and skin",
+              "Avoid",
+              "ASPCA says too much fat or sugar can lead to pancreatitis and names lean cooked chicken as the safer share."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "turkey",
+      "name": "Turkey",
+      "verdict": "safe",
+      "url": "https://meowledge.app/can-cats-eat/turkey",
+      "datePublished": "2026-10-25",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Turkey parts and preparation",
+        "intro": "Plain, cooked, skinless, boneless meat fits the treat budget; skin, bones, drippings and brine are the hazards.",
+        "columns": [
+          "Part / form",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Plain, cooked, skinless, boneless turkey breast, small cube",
+              "Occasional treat",
+              "PetMD says treats should make up no more than 10% of your cat's daily caloric intake."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Turkey skin and fatty scraps",
+              "Avoid",
+              "VCA says turkey skin can trigger pancreatitis; Pet Poison Helpline lists fatty meat drippings, gravies and meat scraps as pancreatitis risks."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Bones",
+              "Avoid",
+              "VCA says bones can splinter and lead to choking or internal injuries; Pet Poison Helpline notes an obstructive risk from discarded bones and trussing."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Gravy, drippings and seasoned or salty leftovers",
+              "Avoid",
+              "Pet Poison Helpline lists gravy, drippings and the salt-saturated brine among the Thanksgiving hazards."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "The salty brine",
+              "Avoid",
+              "Pet Poison Helpline: the salt-saturated solution can cause salt toxicosis, with excessive thirst and urination, vomiting and diarrhea."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "eggs",
+      "name": "Eggs",
+      "verdict": "safe",
+      "url": "https://meowledge.app/can-cats-eat/eggs",
+      "datePublished": "2026-10-28",
+      "lastReviewed": "2026-10-30",
+      "evidenceNote": "This row rests on second-tier veterinary sources (PetMD and VCA Animal Hospitals); no top-tier quote is claimed for it.",
+      "comparison": {
+        "heading": "Egg forms and preparation risk",
+        "intro": "Cooking is the step that makes egg safer; plain and small is the share.",
+        "columns": [
+          "Form / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Fully cooked plain egg white, about a tablespoon",
+              "Occasionally",
+              "Safe as an occasional extra; cook through with no salt, butter or seasoning."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Raw eggs or raw egg whites",
+              "Avoid",
+              "Salmonella risk; raw and undercooked egg stay out of the bowl."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Egg yolk regularly or extra yolk",
+              "Avoid as a routine",
+              "The guidance names egg white; yolk adds fat, and regular yolk feeding adds more."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Salt, butter or seasoning",
+              "Avoid",
+              "Add no salt, butter or seasoning; those extras belong on a human plate."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "pumpkin",
+      "name": "Pumpkin",
+      "verdict": "safe",
+      "url": "https://meowledge.app/can-cats-eat/pumpkin",
+      "datePublished": "2026-10-30",
+      "lastReviewed": "2026-10-30",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Pumpkin forms and preparation risk",
+        "intro": "Plain 100% pumpkin only; pie filling and seeds are the two things to keep away.",
+        "columns": [
+          "Form / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Plain 100% canned pumpkin or plain puree, a teaspoon or two",
+              "Occasionally",
+              "Small occasional mix-in; check the label for a single ingredient."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Pumpkin pie filling",
+              "Avoid",
+              "Carries spices that can be harmful to cats."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Spiced or sweetened pumpkin",
+              "Avoid",
+              "Never spiced or sweetened pumpkin."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Whole seeds or large amounts of seeds",
+              "Avoid",
+              "Can choke a cat or contribute to an intestinal obstruction."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "bananas",
+      "name": "Bananas",
+      "verdict": "safe",
+      "url": "https://meowledge.app/can-cats-eat/bananas",
+      "datePublished": "2026-09-29",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Banana forms and portion",
+        "intro": "The flesh is the shareable part, and only as a small occasional treat.",
+        "columns": [
+          "Form / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Peeled banana, small bite-size piece",
+              "Occasionally",
+              "Safe sparingly as an occasional treat; the peel goes first."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Banana peel",
+              "Remove before sharing",
+              "Always remove the peel first."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Banana plant (Musa acuminata)",
+              "Non-toxic to cats",
+              "ASPCA lists the banana plant as non-toxic to cats and dogs."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Large amounts or daily sharing",
+              "Avoid",
+              "Too much can upset digestion or, with rich food, inflame the pancreas."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "strawberries",
+      "name": "Strawberries",
+      "verdict": "safe",
+      "url": "https://meowledge.app/can-cats-eat/strawberries",
+      "datePublished": "2026-10-08",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Strawberry forms and portion",
+        "intro": "A small plain berry now and then; preparation and sugar are the points to watch.",
+        "columns": [
+          "Form / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "One small strawberry, cut into pieces, stem and leaves removed",
+              "Safe sparingly",
+              "A couple of times a week at most; cats are built for meat, not fruit."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Stem and leaves",
+              "Remove before sharing",
+              "Take the stem off before the berry is shared, and the leaves with it."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Large amount for a diabetic or overweight cat",
+              "Ask a vet",
+              "Sugar can matter for a diabetic or overweight cat; contact a vet if a large amount was eaten."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Exceeding the share",
+              "Stop and watch",
+              "Vomiting or diarrhea is the sign listed when the share is exceeded."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "watermelon",
+      "name": "Watermelon",
+      "verdict": "safe",
+      "url": "https://meowledge.app/can-cats-eat/watermelon",
+      "datePublished": "2026-11-01",
+      "lastReviewed": "2026-11-01",
+      "evidenceNote": "The page combines Cornell Feline Health Center with a commercial source (Hill's Pet) for the rind and seed risk; the flesh guidance is the patient-facing rule from both.",
+      "comparison": {
+        "heading": "Watermelon parts and preparation risk",
+        "intro": "Only the seedless flesh is shareable; the rind and seeds are removed before it reaches the cat.",
+        "columns": [
+          "Part / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Seedless red flesh, small piece",
+              "Yes, occasionally",
+              "The only part the sources describe as shareable; a treat, not a meal."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Rind",
+              "No",
+              "Tough and hard to digest; can upset the stomach or block the gut."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Seeds",
+              "No",
+              "Choking and blockage risk, especially in small cats."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Large piece or overfeeding",
+              "Stop and watch",
+              "Vomiting or diarrhea if overfed; seek care if a large rind piece was swallowed."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "tuna",
+      "name": "Tuna",
+      "verdict": "caution",
+      "url": "https://meowledge.app/can-cats-eat/tuna",
+      "datePublished": "2026-09-22",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Tuna forms and diet risk",
+        "intro": "Occasional tuna is the share; the risks come from large amounts, raw fish, or tuna used as a meal.",
+        "columns": [
+          "Form / use",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Plain canned tuna, now and then as a treat",
+              "Fine occasionally",
+              "Cornell Feline Health Center says an occasional treat is not generally harmful, but treats are usually not a nutritionally complete and balanced food."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Large amounts of canned tuna",
+              "Avoid",
+              "Merck records vitamin E deficiency (pansteatitis) in cats given large quantities of canned tuna."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Tuna in place of balanced cat food",
+              "Avoid",
+              "Cornell says treats should only be fed occasionally and are not a complete and balanced source of nutrition."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "A diet mostly of raw fish",
+              "Avoid",
+              "A peer-reviewed review documents thiamine deficiency in animals fed diets containing predominantly raw fish; cooking fish destroys thiaminase."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Tuna with onion or garlic",
+              "Avoid",
+              "Merck: raw, cooked or concentrated onions and garlic can result in Heinz body hemolytic anemia in cats."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "milk",
+      "name": "Milk",
+      "verdict": "caution",
+      "url": "https://meowledge.app/can-cats-eat/milk",
+      "datePublished": "2026-10-08",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "Cornell and Hill's describe lactose intolerance and stomach upset; they do not describe a poison, a lethal dose or an emergency toxin.",
+      "comparison": {
+        "heading": "Milk and dairy forms",
+        "intro": "Milk is not a toxin, but most adult cats cannot digest its lactose.",
+        "columns": [
+          "Form / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Cow's milk",
+              "Avoid as a treat",
+              "Most cats are lactose-intolerant; diarrhea, vomiting and bloating can follow."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Lactose-free cat milk",
+              "Lower-risk option, occasional taste only",
+              "A tiny amount is lower risk, but it is not necessary and offers no nutrient an adult cat needs."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Other dairy",
+              "Same lactose caution",
+              "Cornell names dairy products, not one drink; the intolerance is to milk sugar in dairy."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Fresh water",
+              "What cats need",
+              "Fresh and plain water is the drink a cat needs instead of milk."
+            ],
+            "tone": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "cheese",
+      "name": "Cheese",
+      "verdict": "caution",
+      "url": "https://meowledge.app/can-cats-eat/cheese",
+      "datePublished": "2026-10-27",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Cheese types and lactose risk",
+        "intro": "Hard, aged cheese is the lower-lactose choice; soft cheeses hold more lactose and can upset a lactose-sensitive cat.",
+        "columns": [
+          "Cheese / situation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Hard, aged cheese such as cheddar, Swiss or Parmesan, dice-sized piece",
+              "Lower risk, once or twice a week",
+              "PetMD says look for hard cheese like cheddar or Swiss and give no more than a dice-sized square only once or twice per week."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Soft, higher-lactose cheese such as cottage cheese, cream cheese or brie",
+              "Avoid",
+              "PetMD says cheeses to avoid include the softer cheeses, which often are much higher in lactose."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "A cat with a known dairy sensitivity",
+              "Avoid all cheese",
+              "The row action says to avoid cheese entirely if the cat has a known dairy sensitivity."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Diarrhea or vomiting after cheese",
+              "Stop and call a vet",
+              "The row action says to stop and consult a vet if diarrhea or vomiting follow; Vets Now notes lactase production slows after weaning and diarrhoea can follow eight to twelve hours after dairy."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "popcorn",
+      "name": "Popcorn",
+      "verdict": "caution",
+      "url": "https://meowledge.app/can-cats-eat/popcorn",
+      "datePublished": "2026-10-08",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Popcorn forms and toppings",
+        "intro": "Plain popped corn is the only share; hard unpopped kernels and toppings are the hazards.",
+        "columns": [
+          "Form / topping",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Plain, air-popped popcorn, no butter, no salt, kernels removed",
+              "The only share",
+              "Pet Poison Helpline's guidance is to hold the butter and salt, and the row's action adds removing unpopped kernels first."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Unpopped kernels",
+              "Avoid",
+              "PetMD: popcorn kernels are often fairly large compared with a cat's mouth and may cause choking or obstruction if swallowed whole."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Butter, salt, caramel or chocolate toppings",
+              "Avoid",
+              "Pet Poison Helpline says hold the butter and salt; the row's action says no butter, salt or toppings."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "dog-food",
+      "name": "Dog Food",
+      "verdict": "caution",
+      "url": "https://meowledge.app/can-cats-eat/dog-food",
+      "datePublished": "2026-09-29",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Dog food vs complete cat food",
+        "intro": "Dog food is not a cat diet. Cats need nutrients such as taurine, vitamin A and arachidonic acid that dog food is not formulated to supply.",
+        "columns": [
+          "Diet / form",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Commercial cat food that is complete and balanced",
+              "Feed this",
+              "Merck says cats should be fed commercially formulated, nutritionally balanced food rather than homemade diets."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Dog food as the regular diet",
+              "Avoid",
+              "Merck: cats have different dietary requirements than dogs and can develop nutritional deficiencies when fed diets formulated for dogs."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "A homemade diet in place of complete cat food",
+              "Avoid",
+              "Merck says cats should be fed commercially formulated, nutritionally balanced food rather than homemade diets."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Long-term feeding of dog food",
+              "Avoid",
+              "PetMD: cats cannot be maintained on a dog food diet, and long-term feeding can have detrimental, if not deadly, consequences."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "chocolate",
+      "name": "Chocolate",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/can-cats-eat/chocolate",
+      "datePublished": "2026-09-29",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "Merck's mg/kg thresholds are dog figures; no cat dose is established. The darker the chocolate, the more theobromine it holds.",
+      "comparison": {
+        "heading": "Chocolate types and risk",
+        "intro": "All chocolate is toxic to cats. Type changes how much methylxanthine it carries, not whether it is safe.",
+        "columns": [
+          "Form / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Dark chocolate, baking chocolate, cocoa powder",
+              "Avoid",
+              "The most dangerous forms — highest in theobromine and caffeine."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Milk chocolate",
+              "Avoid",
+              "Less theobromine than dark, but Pet Poison Helpline says it is still dangerous; sugar and fat can make a cat sick."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "White chocolate",
+              "Avoid",
+              "Holds almost none of the poisons, but its high sugar and fat can still make a cat sick."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Any amount",
+              "Avoid",
+              "No safe amount is known for cats; even a small amount is toxic."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "grapes-raisins",
+      "name": "Grapes & Raisins",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/can-cats-eat/grapes-raisins",
+      "datePublished": "2026-09-22",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "The kidney-injury evidence is in dogs; for cats the stored sources report only anecdotal reports and no published cases. Merck lists tartaric acid as one proposed candidate, not a confirmed toxin.",
+      "comparison": {
+        "heading": "Grape products and lookalikes",
+        "intro": "All grape and raisin products count. A true currant is the harmless lookalike, and published kidney-injury cases are in dogs with only anecdotal cat reports.",
+        "columns": [
+          "Form / product",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Grapes of any kind, even organic or home-grown",
+              "Avoid — treat as toxic",
+              "Pet Poison Helpline: even a small ingestion can cause severe, acute kidney failure, and organic or home-grown grapes are not exempt."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Raisins and Zante currants",
+              "Avoid",
+              "Merck lists grapes, raisins and Zante currants together as members of the Vitis genus."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Grape juice, trail mix, bagels and other foods with grapes or raisins",
+              "Avoid",
+              "Pet Poison Helpline says all types of grape- or raisin-containing products count, including grape juice, trail mix and bagels."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "True currants (Ribes)",
+              "Not the same fruit",
+              "Merck says true currants of the genus Ribes have not been associated with renal injury; reported cases are in dogs."
+            ],
+            "tone": "neutral"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "onions",
+      "name": "Onions",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/can-cats-eat/onions",
+      "datePublished": "2026-09-22",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "The dose figures on this page are case reports of poisoning, not safe limits; a cat can look well for days while red cells are being damaged.",
+      "comparison": {
+        "heading": "Onion forms and preparation risk",
+        "intro": "All forms count. Cooking does not make onion safe, and concentrated forms are just as dangerous.",
+        "columns": [
+          "Form / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Raw onion",
+              "Avoid",
+              "Sulfur compounds damage red blood cells and cause Heinz body hemolytic anemia."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Cooked onion",
+              "Avoid",
+              "Poisoning has been reported in cats after less than a teaspoon of cooked onion."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Onion powder, dehydrated flakes, dry soup mix",
+              "Avoid",
+              "Concentrated forms are the ones that cause poisoning most often."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Green onion or scallion",
+              "Avoid",
+              "Same Allium family; these are poisonous to cats too."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "garlic",
+      "name": "Garlic",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/can-cats-eat/garlic",
+      "datePublished": "2026-11-02",
+      "lastReviewed": "2026-11-02",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Garlic forms and preparation risk",
+        "intro": "No form is safe, and cooking or drying does not remove the hazard.",
+        "columns": [
+          "Form / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Raw, cooked, dried, granulated or powdered garlic",
+              "Avoid",
+              "All Allium forms are poisonous to cats; cats are especially sensitive."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Garlic powder or garlic salt",
+              "Avoid",
+              "Concentrated seasoning forms still carry the same Allium hazard."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Any amount or seasoning",
+              "Avoid",
+              "No safe dose is established; garlic is 3–5 times more toxic than onion on Merck's scale."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "apples",
+      "name": "Apples",
+      "verdict": "safe",
+      "url": "https://meowledge.app/can-cats-eat/apples",
+      "datePublished": "2026-09-25",
+      "lastReviewed": "2026-10-27",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Apple parts and preparation",
+        "intro": "The flesh is the share; the seeds, core, stem and leaves carry cyanide. Peeling and cutting into small pieces are part of the sources' preparation guidance.",
+        "columns": [
+          "Form / part",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Flesh only, peeled, cored and seedless, in small pieces",
+              "Safe in small pieces",
+              "ASPCA lists apples as okay to share and advises cutting harder fruit into bite-size pieces and removing seeds, cores, stems or peels."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Seeds",
+              "Avoid",
+              "ASPCA: stems, leaves and seeds contain cyanide, particularly when wilting."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Core, stem and leaves",
+              "Avoid",
+              "ASPCA's sharing guidance says to remove seeds, cores, stems or peels before offering fruit."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Too much apple flesh",
+              "Caution",
+              "ASPCA warns that too much of a food your pet is not used to can lead to some digestive upset."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "slug": "peanut-butter",
+      "name": "Peanut Butter",
+      "verdict": "caution",
+      "url": "https://meowledge.app/can-cats-eat/peanut-butter",
+      "datePublished": "2026-11-24",
+      "lastReviewed": "2026-11-24",
+      "evidenceNote": "Sources disagree on xylitol: PetMD calls xylitol-containing peanut butter potentially life-threatening, while Merck, ASPCA and Pet Poison Helpline report no recorded xylitol toxicosis in cats. The disagreement is printed, not averaged.",
+      "comparison": {
+        "heading": "Peanut butter forms and label check",
+        "intro": "Plain and less than a teaspoon, or do not share; the label decides which.",
+        "columns": [
+          "Form / preparation",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Plain peanut butter, no xylitol, less than 1 teaspoon",
+              "Small share only",
+              "Empty calories; a small amount can still cause mild stomach upset."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Peanut butter containing xylitol",
+              "Ask a vet — sources disagree",
+              "PetMD calls it potentially life-threatening; other stored sources report no xylitol toxicosis in cats."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Peanut butter and jelly",
+              "No",
+              "The cited peanut-butter page says not to feed cats peanut butter and jelly."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Large amount or daily ration",
+              "Avoid",
+              "A treat limit, not a meal; plain peanut butter adds no nutritional value for cats."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "plant",
+      "slug": "aloe-vera",
+      "name": "Aloe Vera",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/plants/aloe-vera",
+      "datePublished": "2026-11-05",
+      "lastReviewed": "2026-11-05",
+      "evidenceNote": "ASPCA is the source for both the toxic listing and the line that the gel is considered edible. The second ASPCA entry confirms the Aloe vera scientific name.",
+      "comparison": {
+        "heading": "Aloe parts and species names",
+        "intro": "The leaf has two different layers; the toxic one sits just under the skin.",
+        "columns": [
+          "Part / name",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Latex just under the leaf skin",
+              "Toxic",
+              "Saponins and anthraquinones cause vomiting, lethargy and diarrhea."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Chewing a whole leaf",
+              "Avoid",
+              "A chewed leaf exposes the latex even when someone meant to reach the gel."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Clear inner gel",
+              "ASPCA says considered edible",
+              "Edible gel does not turn the potted plant into a snack."
+            ],
+            "tone": "neutral"
+          },
+          {
+            "cells": [
+              "Aloe spp. and other Aloe names",
+              "Same toxic listing",
+              "ASPCA toxic plant list names Aloe vera; the row also carries the broader Aloe spp. aliases."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "plant",
+      "slug": "chrysanthemum",
+      "name": "Chrysanthemum",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/plants/chrysanthemum",
+      "datePublished": "2026-11-17",
+      "lastReviewed": "2026-11-17",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Chrysanthemum names and daisy lookalikes",
+        "intro": "Mum and daisy are names on the Chrysanthemum entry; a gerbera daisy is a different genus.",
+        "columns": [
+          "Plant / name",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Chrysanthemum, mum, daisy (Chrysanthemum spp.)",
+              "Toxic",
+              "ASPCA entry names Chrysanthemum spp. with Daisy and Mum; typical ingestion causes gastrointestinal upset."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Gerbera daisy (Gerbera jamesonii)",
+              "Not covered",
+              "A gerbera daisy is not Chrysanthemum spp.; this page does not assess it."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Pom daisy",
+              "Depends on the botanical name",
+              "If it is a chrysanthemum variety it falls under this entry; a tag saying only daisy is not enough."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Other flowers in a mixed bouquet",
+              "Check separately",
+              "The verdict does not travel to every flower in the bunch."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "plant",
+      "slug": "peace-lily",
+      "name": "Peace Lily",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/plants/peace-lily",
+      "datePublished": "2026-11-20",
+      "lastReviewed": "2026-11-20",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Peace lily names and true-lily lookalikes",
+        "intro": "Peace lily is a Spathiphyllum, not a true lily; the distinction decides the organ risk.",
+        "columns": [
+          "Plant / name",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Peace lily, Spathiphyllum, Mauna Loa peace lily",
+              "Toxic — oral irritation",
+              "Insoluble calcium oxalates cause burning, drooling, vomiting and difficulty swallowing."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "True lilies (Lilium and Hemerocallis)",
+              "Deadly — different plant",
+              "They cause kidney failure; Pet Poison Helpline says peace lily does not result in kidney damage in cats."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Calla lily",
+              "Different plant",
+              "This page does not describe calla lily; identify it separately."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Another plant sharing the pot or vase",
+              "Check each plant",
+              "Identify the second plant on its own rather than extending this entry."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "plant",
+      "slug": "poinsettia",
+      "name": "Poinsettia",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/plants/poinsettia",
+      "datePublished": "2026-11-26",
+      "lastReviewed": "2026-11-26",
+      "evidenceNote": "ASPCA calls the toxicity generally over-rated; Pet Poison Helpline calls the plant mildly toxic. Both statements are printed without averaging them into a safe verdict.",
+      "comparison": {
+        "heading": "Poinsettia names and holiday lookalikes",
+        "intro": "The sap is an irritant; Christmas star and Christmas flower are the same plant, while true lilies and Christmas cactus are not.",
+        "columns": [
+          "Plant / name",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Poinsettia (Euphorbia pulcherrima)",
+              "Toxic — irritant sap",
+              "Milky sap irritates the mouth and stomach, sometimes causing vomiting; generally over-rated in toxicity."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Christmas star / Christmas flower",
+              "Same plant",
+              "Stored aliases for Euphorbia pulcherrima."
+            ],
+            "tone": "neutral"
+          },
+          {
+            "cells": [
+              "True lilies (Lilium, Hemerocallis)",
+              "Deadly — different plant",
+              "Kidney failure risk belongs to true lilies; poinsettia does not borrow their claims."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Christmas cactus (Schlumbergera)",
+              "Different plant",
+              "A different plant with a different entry; this page does not cover it."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "plant",
+      "slug": "snake-plant",
+      "name": "Snake Plant",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/plants/snake-plant",
+      "datePublished": "2026-11-06",
+      "lastReviewed": "2026-11-06",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Snake plant names, parts and lookalikes",
+        "intro": "Several names point to one plant; one similar-sounding name does not.",
+        "columns": [
+          "Name / part",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Leaves and stems",
+              "Toxic",
+              "Saponins irritate the digestive tract and cause drooling and vomiting."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Cats specifically",
+              "Watch wobbly gait and dilated pupils",
+              "These signs are reported specifically in cats; treat wobbliness as urgent."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Mother-in-law's tongue, good luck plant, Sansevieria trifasciata, Dracaena trifasciata",
+              "Same plant",
+              "Common names and botanical synonyms for the same entry."
+            ],
+            "tone": "neutral"
+          },
+          {
+            "cells": [
+              "Hawaiian Ti",
+              "Different plant",
+              "Some people also call it a snake plant, but it is a different plant and not the subject of this entry."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "plant",
+      "slug": "true-lilies",
+      "name": "True Lilies (Lilium & Hemerocallis)",
+      "verdict": "deadly",
+      "url": "https://meowledge.app/plants/true-lilies",
+      "datePublished": "2026-09-15",
+      "lastReviewed": "2026-11-04",
+      "evidenceNote": "The sources give different timing windows: Merck says signs begin within 1–3 hours and kidney signs over 12–30 hours, while the FDA gives 0–12 hours for first signs and 12–24 hours for kidney signs. Each window is printed as its own source gives it.",
+      "comparison": {
+        "heading": "Lookalike lilies: which name is a true lily?",
+        "intro": "Not every plant called a lily causes kidney failure. The name on the label is not enough — the genus decides.",
+        "columns": [
+          "Plant",
+          "Verdict",
+          "How it differs"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "True lilies — Lilium (Easter, Asiatic, Oriental, stargazer, tiger) and daylily (Hemerocallis)",
+              "Deadly",
+              "Every part, pollen and vase water can cause acute kidney failure in cats."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Lily of the valley (Convallaria majalis)",
+              "Danger — not a true lily",
+              "Cardiac glycosides can cause an abnormal heart rhythm; it does not cause the kidney failure of true lilies."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Peace lily (Spathiphyllum)",
+              "Toxic — not a true lily",
+              "Calcium oxalate irritation of the mouth and GI tract; it does not result in kidney damage in cats."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Calla lily (Zantedeschia)",
+              "Not a true lily",
+              "Calcium oxalate oral irritation; does not cause kidney failure."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Peruvian lily (Alstroemeria)",
+              "Not a true lily",
+              "Mild stomach upset after a large amount; it does not cause kidney failure."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "plant",
+      "slug": "tulip",
+      "name": "Tulip",
+      "verdict": "toxic",
+      "url": "https://meowledge.app/plants/tulip",
+      "datePublished": "2026-11-04",
+      "lastReviewed": "2026-11-04",
+      "evidenceNote": "ASPCA prints a shorter sign list than Pet Poison Helpline; the page prints each list separately rather than merging them into one range. Neither source sets a single toxic dose or onset time.",
+      "comparison": {
+        "heading": "Tulip parts and lookalike spring bulbs",
+        "intro": "The part decides the severity; hyacinths share the spring-bulb risk but are a different plant.",
+        "columns": [
+          "Plant / part",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Tulip leaf, stem or flower",
+              "Toxic — milder exposure",
+              "Small amounts may cause mild nausea and vomiting; the toxin is less concentrated here."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Tulip bulb (the most dangerous part)",
+              "Avoid — urgent if chewed",
+              "Highest toxin concentration; persistent gastrointestinal distress, lethargy and, after a large amount, heart-rate and breathing changes."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Hyacinth",
+              "Toxic — different plant",
+              "Pet Poison Helpline names hyacinths alongside tulips as spring bulbs with toxic alkaloids concentrated in the bulb."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Any tulip cultivar (Tulipa spp.)",
+              "Same verdict",
+              "ASPCA's entry is for the genus; garden and cut-flower tulips are judged as tulips."
+            ],
+            "tone": "no"
+          }
+        ]
+      }
+    },
+    {
+      "family": "plant",
+      "slug": "spider-plant",
+      "name": "Spider Plant",
+      "verdict": "safe",
+      "url": "https://meowledge.app/plants/spider-plant",
+      "datePublished": "2026-11-11",
+      "lastReviewed": "2026-11-11",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Spider plant names and coverage",
+        "intro": "One botanical species is on the ASPCA non-toxic list; the listing does not travel to every pot or every lookalike name.",
+        "columns": [
+          "Plant / part",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Spider plant (Chlorophytum comosum)",
+              "Non-toxic to cats",
+              "ASPCA lists Chlorophytum comosum as non-toxic to cats and dogs."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Large amount of leaves",
+              "Volume effect, not poison",
+              "Fiber and bulk can fill the stomach and cause vomiting; the listing is not a food recommendation."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Other plants in a mixed planter",
+              "Not covered",
+              "The verdict belongs to Chlorophytum comosum alone; identify each plant separately."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Unclear botanical name on a tag",
+              "Check separately",
+              "A tag printing another name is not enough to match this entry; treat it as unidentified."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    },
+    {
+      "family": "plant",
+      "slug": "rose",
+      "name": "Rose",
+      "verdict": "safe",
+      "url": "https://meowledge.app/plants/rose",
+      "datePublished": "2026-11-07",
+      "lastReviewed": "2026-11-07",
+      "evidenceNote": "",
+      "comparison": {
+        "heading": "Rose names and physical hazards",
+        "intro": "Rosa species is on the non-toxic list; the thorns are a separate physical risk and a rose lily is not a rose.",
+        "columns": [
+          "Plant / part",
+          "Verdict",
+          "What the sources say"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Rose (Rosa species) — leaves, petals and stems",
+              "Non-toxic to cats",
+              "ASPCA lists Rosa species as non-toxic to cats, dogs and horses; no toxic principle is listed."
+            ],
+            "tone": "ok"
+          },
+          {
+            "cells": [
+              "Thorns",
+              "Physical hazard, not poisoning",
+              "Thorns can scratch or puncture a paw, nose or mouth; the safe verdict covers the tissue, not the sharp end."
+            ],
+            "tone": "caution"
+          },
+          {
+            "cells": [
+              "Rose lily",
+              "Not covered by the rose entry",
+              "A rose lily is not a Rosa species; check it separately."
+            ],
+            "tone": "no"
+          },
+          {
+            "cells": [
+              "Other stems in a mixed bouquet",
+              "Not covered",
+              "The rose entry says nothing about other flowers; identify each stem separately."
+            ],
+            "tone": "caution"
+          }
+        ]
+      }
+    }
+  ]
+}

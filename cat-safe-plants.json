@@ -1,1 +1,315 @@
-{"_comment":"Plants the ASPCA Animal Poison Control lists as Non-Toxic to Cats, grouped by setting, each with the quoted line from its own plant page. CC BY 4.0. Generated from the safe rows on /plants.","version":"1.0","updated":"2026-11-05","rows":[{"slug":"spider-plant","name":"Spider Plant","scientificName":"Chlorophytum comosum","family":"Asparagaceae","setting":"houseplant","why":"Its dangling leaves are the ones cats chew; the ASPCA lists it as non-toxic.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Spider Plant","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-plant","quote":"Scientific Name: Chlorophytum comosum Family: Asparagaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats"}},{"slug":"areca-palm","name":"Areca Palm","scientificName":"Dypsis lutescens","family":"Palmae","setting":"houseplant","why":"A tall indoor palm the ASPCA lists as non-toxic; the fronds are the part a cat can reach.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Areca Palm","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/areca-palm","quote":"Scientific Name: Dypsis lutescens Family: Palmae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"parlor-palm","name":"Parlor Palm","scientificName":"Chamaedorea elegans","family":"Palmae","setting":"houseplant","why":"A small indoor palm on the non-toxic list, and one that tolerates the low light that puts it within reach.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Parlor Palm","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parlor-palm","quote":"Scientific Name: Chamaedorea elegans Family: Palmae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats"}},{"slug":"cast-iron-plant","name":"Cast-iron Plant","scientificName":"Aspidistra elatior","family":"Liliaceae","setting":"houseplant","why":"A shade-tolerant floor plant listed as non-toxic; the leaves are tough, so a chewed edge is rarely swallowed.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Cast-iron Plant","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant","quote":"Scientific Name: Aspidistra elatior Family: Liliaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"calathea","name":"Calathea","scientificName":"Calathea spp.","family":"Marantaceae","setting":"houseplant","why":"A patterned-leaf plant on the non-toxic list; keep it out of reach anyway, because a chewed leaf still ends up as vomit.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Calathea","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea","quote":"Scientific Name: Calathea spp. Family: Marantaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"boston-fern","name":"Boston Fern","scientificName":"Nephrolepis exalta bostoniensis","family":"Dryopteridaceae","setting":"houseplant","why":"A hanging fern listed as non-toxic; the fronds shed, and a cat will play with what falls.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Boston Fern","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern","quote":"Scientific Name: Nephrolepis exalta bostoniensis Family: Dryopteridaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats"}},{"slug":"african-violet","name":"African Violet","scientificName":"Saintpaulia spp.","family":"Gesneriaceae","setting":"houseplant","why":"A flowering windowsill plant the ASPCA lists as non-toxic.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — African Violet","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-violet","quote":"Scientific Name: Saintpaulia spp. Family: Gesneriaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"christmas-cactus","name":"Christmas Cactus","scientificName":"Schlumbergera bridgesii","family":"Cactaceae","setting":"houseplant","why":"A winter-flowering cactus on the non-toxic list, which is not true of most succulents.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Christmas Cactus","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-cactus","quote":"Scientific Name: Schlumbergera bridgesii Family: Cactaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"haworthia","name":"Haworthia","scientificName":"Haworthia species","family":"Liliaceae","setting":"houseplant","why":"A small succulent the ASPCA lists as non-toxic; it fits a windowsill, which is exactly where a cat sits.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Haworthia","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/haworthia","quote":"Scientific Name: Haworthia species Family: Liliaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats Toxic Principles: Non-toxic"}},{"slug":"bamboo","name":"Bamboo","scientificName":"Phyllostachys aurea","family":"Gramineae","setting":"houseplant","why":"True bamboo is on the non-toxic list. Lucky bamboo is a different plant and needs its own check.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Bamboo","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo","quote":"Scientific Name: Phyllostachys aurea Family: Gramineae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"basil","name":"Basil","scientificName":"Ocimum basilicum","family":"Lamiaceae","setting":"herb","why":"A kitchen herb listed as non-toxic; a cat that eats a lot of any herb can still be sick.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Basil","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/basil","quote":"Scientific Name: Ocimum basilicum Family: Lamiacea Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats"}},{"slug":"rose","name":"Rose","scientificName":"Rosa Species","family":"Rosaceae","setting":"cut-flower","why":"The thorns are the real hazard here, not the plant.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Rose","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose","quote":"Scientific Name: Rosa Species Family: Rosaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses Toxic Principles: Non-toxic"}},{"slug":"sunflower","name":"Sunflower","scientificName":"helianthus angustifolius","family":"Compositae","setting":"cut-flower","why":"The flower is listed as non-toxic; the seeds are people food, so keep them out of the bowl.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Sunflower","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sunflower","quote":"Scientific Name: helianthus angustifolius Family: Compositae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"petunia","name":"Petunia","scientificName":"Petunia species","family":"Solanaceae","setting":"cut-flower","why":"A bedding plant listed as non-toxic even though it sits in the nightshade family.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Petunia","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/petunia","quote":"Scientific Name: Petunia species Family: Solanaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses Toxic Principles: Non-toxic"}},{"slug":"zinnia","name":"Zinnia","scientificName":"Zinnia species","family":"Asteraceae","setting":"cut-flower","why":"An easy annual for a cat household; the vase water is the part to watch.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Zinnia","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/zinnia","quote":"Scientific Name: Zinnia species Family: Asteraceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"hibiscus","name":"Hibiscus","scientificName":"Hibiscus syriacus","family":"Malvaceae","setting":"cut-flower","why":"The ASPCA's entry covers Hibiscus syriacus, which it lists as non-toxic to cats.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Hibiscus","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hibiscus","quote":"Scientific Name: Hibiscus syriacus Family: Malvaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses Toxic Principles: Non-toxic"}},{"slug":"babys-breath","name":"Baby's Breath","scientificName":"Gypsophila elegans","family":"Caryophyllaceae","setting":"cut-flower","why":"Listed as non-toxic; the ASPCA notes that mild stomach upset can still follow if a pet eats it.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Baby's Breath","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/babys-breath","quote":"Scientific Name: Gypsophila elegans Family: Caryophyllaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses Toxic Principles: Non-toxic Clinical Signs: Mild GI upset such as vomiting, and diarrhea may be seen if ingested."}},{"slug":"rosemary","name":"Rosemary","scientificName":"Rosmarinus officinalis","family":"Lamiaceae","setting":"herb","why":"A kitchen herb the ASPCA lists as non-toxic; it is still a plant a cat may chew and then vomit.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Rosemary","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary","quote":"Scientific Name: Rosmarinus officinalis Family: Lamiaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"prayer-plant","name":"Prayer Plant","scientificName":"Calathea insignis","family":"Marantaceae","setting":"houseplant","why":"Its patterned leaves are the ones cats chew; the ASPCA lists it as non-toxic.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Prayer Plant","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant","quote":"Scientific Name: Calathea insignis Family: Marantaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"orchid","name":"Phalaenopsis Orchid","scientificName":"Orchid","family":"Orchidaceae","setting":"houseplant","why":"The ASPCA's entry covers the moth orchid (Phalaenopsis), not every orchid genus.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Phalaenopsis Orchid","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/phalaenopsis-orchid","quote":"Scientific Name: Phalaenopsis sp. Family: Orchidaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"alstroemeria","name":"Alstroemeria","scientificName":"Peruvian Lily","family":"Liliaceae","setting":"cut-flower","why":"Not a true lily: the ASPCA lists Alstroemeria as non-toxic to cats, unlike Lilium and Hemerocallis.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Peruvian Lily","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peruvian-lily","quote":"Scientific Name: Alstroemeria Family: Liliaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}},{"slug":"gerbera","name":"Gerbera","scientificName":"Gerber Daisy","family":"Compositae","setting":"cut-flower","why":"The ASPCA's Gerber Daisy entry covers Gerbera jamesonii; 'daisy' on its own is not a verdict.","whyKind":"advice","source":{"label":"ASPCA Animal Poison Control — Gerber Daisy","url":"https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/gerber-daisy","quote":"Scientific Name: Gerbera jamesonii Family: Compositae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"}}]}
+{
+  "_comment": "Plants the ASPCA Animal Poison Control lists as Non-Toxic to Cats, grouped by setting, each with the quoted line from its own plant page. CC BY 4.0. Generated from the safe rows on /plants.",
+  "version": "1.0",
+  "updated": "2026-11-11",
+  "rows": [
+    {
+      "slug": "spider-plant",
+      "name": "Spider Plant",
+      "scientificName": "Chlorophytum comosum",
+      "family": "Asparagaceae",
+      "setting": "houseplant",
+      "why": "Its dangling leaves are the ones cats chew; the ASPCA lists it as non-toxic.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Spider Plant",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/spider-plant",
+        "quote": "Scientific Name: Chlorophytum comosum Family: Asparagaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats"
+      }
+    },
+    {
+      "slug": "areca-palm",
+      "name": "Areca Palm",
+      "scientificName": "Dypsis lutescens",
+      "family": "Palmae",
+      "setting": "houseplant",
+      "why": "A tall indoor palm the ASPCA lists as non-toxic; the fronds are the part a cat can reach.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Areca Palm",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/areca-palm",
+        "quote": "Scientific Name: Dypsis lutescens Family: Palmae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "parlor-palm",
+      "name": "Parlor Palm",
+      "scientificName": "Chamaedorea elegans",
+      "family": "Palmae",
+      "setting": "houseplant",
+      "why": "A small indoor palm on the non-toxic list, and one that tolerates the low light that puts it within reach.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Parlor Palm",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parlor-palm",
+        "quote": "Scientific Name: Chamaedorea elegans Family: Palmae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats"
+      }
+    },
+    {
+      "slug": "cast-iron-plant",
+      "name": "Cast-iron Plant",
+      "scientificName": "Aspidistra elatior",
+      "family": "Liliaceae",
+      "setting": "houseplant",
+      "why": "A shade-tolerant floor plant listed as non-toxic; the leaves are tough, so a chewed edge is rarely swallowed.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Cast-iron Plant",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant",
+        "quote": "Scientific Name: Aspidistra elatior Family: Liliaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "calathea",
+      "name": "Calathea",
+      "scientificName": "Calathea spp.",
+      "family": "Marantaceae",
+      "setting": "houseplant",
+      "why": "A patterned-leaf plant on the non-toxic list; keep it out of reach anyway, because a chewed leaf still ends up as vomit.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Calathea",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea",
+        "quote": "Scientific Name: Calathea spp. Family: Marantaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "boston-fern",
+      "name": "Boston Fern",
+      "scientificName": "Nephrolepis exalta bostoniensis",
+      "family": "Dryopteridaceae",
+      "setting": "houseplant",
+      "why": "A hanging fern listed as non-toxic; the fronds shed, and a cat will play with what falls.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Boston Fern",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern",
+        "quote": "Scientific Name: Nephrolepis exalta bostoniensis Family: Dryopteridaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats"
+      }
+    },
+    {
+      "slug": "african-violet",
+      "name": "African Violet",
+      "scientificName": "Saintpaulia spp.",
+      "family": "Gesneriaceae",
+      "setting": "houseplant",
+      "why": "A flowering windowsill plant the ASPCA lists as non-toxic.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — African Violet",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-violet",
+        "quote": "Scientific Name: Saintpaulia spp. Family: Gesneriaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "christmas-cactus",
+      "name": "Christmas Cactus",
+      "scientificName": "Schlumbergera bridgesii",
+      "family": "Cactaceae",
+      "setting": "houseplant",
+      "why": "A winter-flowering cactus on the non-toxic list, which is not true of most succulents.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Christmas Cactus",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-cactus",
+        "quote": "Scientific Name: Schlumbergera bridgesii Family: Cactaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "haworthia",
+      "name": "Haworthia",
+      "scientificName": "Haworthia species",
+      "family": "Liliaceae",
+      "setting": "houseplant",
+      "why": "A small succulent the ASPCA lists as non-toxic; it fits a windowsill, which is exactly where a cat sits.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Haworthia",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/haworthia",
+        "quote": "Scientific Name: Haworthia species Family: Liliaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats Toxic Principles: Non-toxic"
+      }
+    },
+    {
+      "slug": "bamboo",
+      "name": "Bamboo",
+      "scientificName": "Phyllostachys aurea",
+      "family": "Gramineae",
+      "setting": "houseplant",
+      "why": "True bamboo is on the non-toxic list. Lucky bamboo is a different plant and needs its own check.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Bamboo",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo",
+        "quote": "Scientific Name: Phyllostachys aurea Family: Gramineae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "basil",
+      "name": "Basil",
+      "scientificName": "Ocimum basilicum",
+      "family": "Lamiaceae",
+      "setting": "herb",
+      "why": "A kitchen herb listed as non-toxic; a cat that eats a lot of any herb can still be sick.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Basil",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/basil",
+        "quote": "Scientific Name: Ocimum basilicum Family: Lamiacea Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats"
+      }
+    },
+    {
+      "slug": "rose",
+      "name": "Rose",
+      "scientificName": "Rosa spp.",
+      "family": "Rosaceae",
+      "setting": "cut-flower",
+      "why": "The thorns are the real hazard here, not the plant.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Rose",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose",
+        "quote": "Scientific Name: Rosa Species Family: Rosaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses Toxic Principles: Non-toxic"
+      }
+    },
+    {
+      "slug": "sunflower",
+      "name": "Sunflower",
+      "scientificName": "helianthus angustifolius",
+      "family": "Compositae",
+      "setting": "cut-flower",
+      "why": "The flower is listed as non-toxic; the seeds are people food, so keep them out of the bowl.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Sunflower",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sunflower",
+        "quote": "Scientific Name: helianthus angustifolius Family: Compositae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "petunia",
+      "name": "Petunia",
+      "scientificName": "Petunia species",
+      "family": "Solanaceae",
+      "setting": "cut-flower",
+      "why": "A bedding plant listed as non-toxic even though it sits in the nightshade family.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Petunia",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/petunia",
+        "quote": "Scientific Name: Petunia species Family: Solanaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses Toxic Principles: Non-toxic"
+      }
+    },
+    {
+      "slug": "zinnia",
+      "name": "Zinnia",
+      "scientificName": "Zinnia species",
+      "family": "Asteraceae",
+      "setting": "cut-flower",
+      "why": "An easy annual for a cat household; the vase water is the part to watch.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Zinnia",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/zinnia",
+        "quote": "Scientific Name: Zinnia species Family: Asteraceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "hibiscus",
+      "name": "Hibiscus",
+      "scientificName": "Hibiscus syriacus",
+      "family": "Malvaceae",
+      "setting": "cut-flower",
+      "why": "The ASPCA's entry covers Hibiscus syriacus, which it lists as non-toxic to cats.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Hibiscus",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hibiscus",
+        "quote": "Scientific Name: Hibiscus syriacus Family: Malvaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses Toxic Principles: Non-toxic"
+      }
+    },
+    {
+      "slug": "babys-breath",
+      "name": "Baby's Breath",
+      "scientificName": "Gypsophila elegans",
+      "family": "Caryophyllaceae",
+      "setting": "cut-flower",
+      "why": "Listed as non-toxic; the ASPCA notes that mild stomach upset can still follow if a pet eats it.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Baby's Breath",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/babys-breath",
+        "quote": "Scientific Name: Gypsophila elegans Family: Caryophyllaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses Toxic Principles: Non-toxic Clinical Signs: Mild GI upset such as vomiting, and diarrhea may be seen if ingested."
+      }
+    },
+    {
+      "slug": "rosemary",
+      "name": "Rosemary",
+      "scientificName": "Rosmarinus officinalis",
+      "family": "Lamiaceae",
+      "setting": "herb",
+      "why": "A kitchen herb the ASPCA lists as non-toxic; it is still a plant a cat may chew and then vomit.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Rosemary",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary",
+        "quote": "Scientific Name: Rosmarinus officinalis Family: Lamiaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "prayer-plant",
+      "name": "Prayer Plant",
+      "scientificName": "Calathea insignis",
+      "family": "Marantaceae",
+      "setting": "houseplant",
+      "why": "Its patterned leaves are the ones cats chew; the ASPCA lists it as non-toxic.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Prayer Plant",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant",
+        "quote": "Scientific Name: Calathea insignis Family: Marantaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "orchid",
+      "name": "Phalaenopsis Orchid",
+      "scientificName": "Orchid",
+      "family": "Orchidaceae",
+      "setting": "houseplant",
+      "why": "The ASPCA's entry covers the moth orchid (Phalaenopsis), not every orchid genus.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Phalaenopsis Orchid",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/phalaenopsis-orchid",
+        "quote": "Scientific Name: Phalaenopsis sp. Family: Orchidaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "alstroemeria",
+      "name": "Alstroemeria",
+      "scientificName": "Peruvian Lily",
+      "family": "Liliaceae",
+      "setting": "cut-flower",
+      "why": "Not a true lily: the ASPCA lists Alstroemeria as non-toxic to cats, unlike Lilium and Hemerocallis.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Peruvian Lily",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peruvian-lily",
+        "quote": "Scientific Name: Alstroemeria Family: Liliaceae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    },
+    {
+      "slug": "gerbera",
+      "name": "Gerbera",
+      "scientificName": "Gerber Daisy",
+      "family": "Compositae",
+      "setting": "cut-flower",
+      "why": "The ASPCA's Gerber Daisy entry covers Gerbera jamesonii; 'daisy' on its own is not a verdict.",
+      "whyKind": "advice",
+      "source": {
+        "label": "ASPCA Animal Poison Control — Gerber Daisy",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/gerber-daisy",
+        "quote": "Scientific Name: Gerbera jamesonii Family: Compositae Non-Toxicity: Non-Toxic to Dogs, Non-Toxic to Cats, Non-Toxic to Horses"
+      }
+    }
+  ]
+}
